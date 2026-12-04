@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Sixtyfour', sans-serif;
+  background: #0c0a0e;
+}
+
+div {
+  font-family: 'Press Start 2P', cursive;
+}
+
+
+hr {
+    border: none;
+    border-top: 3px dashed #71fc00;
+    margin: 30px 0;
+}
+
+
+.title {
+    padding: 50px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 60px;
+    color: #8200fc;
+    animation: glitch 4s infinite steps(1);
+}
+
+.nav {
+    padding: 20px;
+    padding-left: 70px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 25px;
+    color: #8200fc;
+    transition: color 0.3s ease;
+}
+
+.deco {
+    padding: 20px;
+    padding-left: 70px;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 25px;
+    color: #2efc00;
+    transition: color 0.3s ease;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #5a03ab;
+}
+
+.nav a:hover {
+    color: #00ffff;
+}
+
+@keyframes glitch {
+    0%, 90%, 100% {
+        text-shadow:
+            3px 3px 0px #00ffff,
+            6px 6px 0px #0066ff;
+    }
+
+    91% {
+        text-shadow:
+            -5px 2px 0px #00ffff,
+            7px -3px 0px #ff00ff;
+    }
+
+    93% {
+        text-shadow:
+            8px -4px 0px #00ffff,
+            -6px 5px 0px #ff00ff;
+    }
+
+    95% {
+        text-shadow:
+            -3px -6px 0px #00ffff,
+            5px 7px 0px #0066ff;
+    }
+
+    97% {
+        text-shadow:
+            3px 3px 0px #00ffff,
+            6px 6px 0px #0066ff;
+    }
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+  .topbar {
+    padding: 0 5%;
+  }
+}
