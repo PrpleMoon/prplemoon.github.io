@@ -56,6 +56,24 @@ hr {
     color: #00ffff;
 }
 
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.container img {
+    width: 1080px;
+    height: auto;
+}
+
+.text {
+    color: #2efc00;
+    flex: 1;
+}
+
+
+
 @keyframes glitch {
     0%, 90%, 100% {
         text-shadow:
